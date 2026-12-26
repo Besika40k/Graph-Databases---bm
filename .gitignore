@@ -1,0 +1,12 @@
+# Local secrets
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Course slides: not ours to republish in a public repo
+docs/slides/
